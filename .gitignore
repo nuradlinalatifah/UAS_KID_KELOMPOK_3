@@ -1,0 +1,25 @@
+
+# Private key
+kunci_privat.pem
+**/kunci_privat.pem
+
+# File terenkripsi
+*.enc
+*.paket.enc
+
+# File sementara dan hasil simulasi serangan
+surat_ubah.txt
+surat_diubah.txt
+nilai_diubah.csv
+dokumen_palsu.txt
+
+# Hash hasil pengujian
+*.sha256
+
+# File tanda tangan pengujian
+*.sig
+
+# Environment dan cache
+.env
+__pycache__/
+.ipynb_checkpoints/
